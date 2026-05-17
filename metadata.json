@@ -1,0 +1,6 @@
+{
+  "name": "CareStream Health",
+  "description": "Premium health monitoring dashboard for patients and doctors, integrating real-time ESP32 sensor data via ThingSpeak.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
